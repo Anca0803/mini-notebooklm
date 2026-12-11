@@ -1,7 +1,7 @@
 # Context sent to the LLM
 
 Source: data/openstax_1-7_financial_instruments.md  
-Context method: keyword retrieval  
+Context method: direct injection  
 Sections sent: S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19
 
 ## Full prompt (system + user)
