@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "app": "Finance Quiz Creator (Mini NotebookLM)",
+    "source": "data/openstax_1-7_financial_instruments.md",
+    "task": "default",
+    "audience": "Adult beginners taking an introductory finance course (no prior finance knowledge, English as a working language)",
+    "provider": "example",
+    "model": "not an LLM run",
+    "context_method": "direct injection",
+    "sections_sent": [
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11",
+      "S12",
+      "S13",
+      "S14",
+      "S15",
+      "S16",
+      "S17",
+      "S18",
+      "S19"
+    ],
+    "generated_at": "2026-12-11 09:45",
+    "note": "EXAMPLE OUTPUT - written in the app's exact format to show the result before the first real run. Run `python app.py` to replace it with a real LLM-generated quiz."
+  },
+  "title": "Money Market vs. Capital Market Instruments",
+  "audience": "Adult beginners taking an introductory finance course",
+  "questions": [
+    {
+      "id": 1,
+      "question": "In the money market, what does \"short-term\" mean?",
+      "options": {
+        "A": "Maturities of less than one year, sometimes as short as overnight",
+        "B": "Maturities of 2 to 10 years",
+        "C": "Maturities of exactly 13 weeks",
+        "D": "No maturity date at all"
+      },
+      "answer": "A",
+      "explanation": "Money market securities mature in under a year, and some mature overnight.",
+      "source_section": "S4",
+      "evidence_quote": "maturities of less than one year–sometimes as short as overnight",
+      "evidence_verified": true
+    },
+    {
+      "id": 2,
+      "question": "Which tax advantage do Treasury bills have?",
+      "options": {
+        "A": "They are exempt from all taxes",
+        "B": "They are exempt from state and local income taxes",
+        "C": "They are exempt only from federal taxes",
+        "D": "They have no tax advantage"
+      },
+      "answer": "B",
+      "explanation": "T-bill interest is not taxed by states or local governments, which helps keep their interest rates low.",
+      "source_section": "S6",
+      "evidence_quote": "T-bills are also exempt from state and local income taxes.",
+      "evidence_verified": true
+    },
+    {
+      "id": 3,
+      "question": "What is the maturity range of commercial paper?",
+      "options": {
+        "A": "One to 30 days",
+        "B": "Two weeks to six months",
+        "C": "One to 270 days",
+        "D": "20 or 30 years"
+      },
+      "answer": "C",
+      "explanation": "Commercial paper is short-term corporate debt that matures within 270 days.",
+      "source_section": "S7",
+      "evidence_quote": "Commercial paper has a maturity of one to 270 days.",
+      "evidence_verified": true
+    },
+    {
+      "id": 4,
+      "question": "What can an investor do to cash out a negotiable CD (NCD) before maturity?",
+      "options": {
+        "A": "Pay a penalty to the issuing bank",
+        "B": "Claim it from deposit insurance",
+        "C": "Sell it in the secondary market",
+        "D": "Nothing; NCDs cannot be cashed out early"
+      },
+      "answer": "C",
+      "explanation": "Unlike a typical CD, an NCD can be traded in a robust secondary market before it matures.",
+      "source_section": "S10",
+      "evidence_quote": "When the investor wishes to cash out early, there is a robust secondary market for trading the NCD.",
+      "evidence_verified": true
+    },
+    {
+      "id": 5,
+      "question": "What does the federal funds market traditionally consist of?",
+      "options": {
+        "A": "Long-term loans from the government to companies",
+        "B": "Overnight borrowing and lending of funds among depository financial institutions",
+        "C": "Sales of Treasury bonds to individual investors",
+        "D": "Trading of stocks on the NYSE"
+      },
+      "answer": "B",
+      "explanation": "Banks lend each other immediately available funds overnight, and the Federal Reserve targets the rate.",
+      "source_section": "S11",
+      "evidence_quote": "the overnight borrowing and lending of immediately available funds among depository financial institutions",
+      "evidence_verified": true
+    },
+    {
+      "id": 6,
+      "question": "What maturities do Treasury notes have?",
+      "options": {
+        "A": "Less than one year",
+        "B": "2 to 10 years",
+        "C": "20 or 30 years",
+        "D": "They never mature"
+      },
+      "answer": "B",
+      "explanation": "T-notes are medium-term government debt; T-bonds are the 20- or 30-year issues.",
+      "source_section": "S14",
+      "evidence_quote": "Treasury notes are US government debt instruments with maturities of 2 to 10 years.",
+      "evidence_verified": true
+    },
+    {
+      "id": 7,
+      "question": "Why are municipal bonds attractive to investors in high income brackets?",
+      "options": {
+        "A": "They can never default",
+        "B": "Their interest is always exempt from federal taxes",
+        "C": "They pay the highest coupon rates on the market",
+        "D": "They mature overnight"
+      },
+      "answer": "B",
+      "explanation": "Munis' interest is always free of federal tax and sometimes of state and local tax.",
+      "source_section": "S16",
+      "evidence_quote": "Interest on munis is always exempt from federal taxes and sometimes exempt from state and local taxes.",
+      "evidence_verified": true
+    },
+    {
+      "id": 8,
+      "question": "Why are the cash flows from stocks more uncertain than those from bonds?",
+      "options": {
+        "A": "Stocks have shorter maturities",
+        "B": "Stocks are issued only by small companies",
+        "C": "No contract guarantees the dividends or the time and price at which the stock can be sold",
+        "D": "Stocks are written in an indenture"
+      },
+      "answer": "C",
+      "explanation": "Bonds have contracts that fix their payments; stocks do not.",
+      "source_section": "S18",
+      "evidence_quote": "no contract guarantees the size of the dividends or the time or resale price of the stock",
+      "evidence_verified": true
+    }
+  ],
+  "not_covered": []
+}
