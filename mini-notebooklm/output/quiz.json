@@ -6,7 +6,7 @@
     "audience": "Adult beginners taking an introductory finance course (no prior finance knowledge, English as a working language)",
     "provider": "cohere",
     "model": "command-a-03-2025",
-    "context_method": "direct injection",
+    "context_method": "keyword retrieval",
     "sections_sent": [
       "S2",
       "S3",
@@ -27,22 +27,22 @@
       "S18",
       "S19"
     ],
-    "generated_at": "2026-12-11 12:52"
+    "generated_at": "2026-12-11 14:07"
   },
   "title": "Money Market vs Capital Market Instruments",
   "audience": "Adult beginners taking an introductory finance course",
   "questions": [
     {
       "id": 1,
-      "question": "What is a key feature of money market instruments?",
+      "question": "What is a key characteristic of money market securities?",
       "options": {
-        "A": "Maturities of more than 1 year",
+        "A": "Maturities of more than one year",
         "B": "High default risk",
-        "C": "Maturities of less than 1 year",
+        "C": "Maturities of less than one year",
         "D": "Low liquidity"
       },
       "answer": "C",
-      "explanation": "Money market instruments have maturities of less than one year, making them short-term investments.",
+      "explanation": "Money market securities have maturities of less than one year, making them short-term investments.",
       "source_section": "S4",
       "evidence_quote": "“Short-term” refers to money market securities having maturities of less than one year–sometimes as short as overnight.",
       "evidence_verified": true
@@ -59,97 +59,97 @@
       "answer": "B",
       "explanation": "Commercial paper is a short-term, unsecured debt security issued by corporations, making it a money market instrument.",
       "source_section": "S7",
-      "evidence_quote": "Commercial paper (CP) is a short-term, unsecured debt security issued by corporations and financial institutions.",
+      "evidence_quote": "Commercial paper (CP) is a short-term, unsecured debt security issued by corporations and financial institutions to meet short-term financing needs.",
       "evidence_verified": true
     },
     {
       "id": 3,
-      "question": "What is a characteristic of capital market instruments?",
-      "options": {
-        "A": "Low default risk",
-        "B": "High liquidity",
-        "C": "Maturities of less than 1 year",
-        "D": "Default risk varies from low to high"
-      },
-      "answer": "D",
-      "explanation": "Capital market instruments have varying default risks, from low to high, unlike money market instruments which are generally low-risk.",
-      "source_section": "S12",
-      "evidence_quote": "default risk varies to a greater degree from low to high",
-      "evidence_verified": true
-    },
-    {
-      "id": 4,
-      "question": "Which instrument is typically traded in the capital market?",
-      "options": {
-        "A": "Treasury bills",
-        "B": "Commercial paper",
-        "C": "Treasury notes",
-        "D": "Negotiable certificates of deposit"
-      },
-      "answer": "C",
-      "explanation": "Treasury notes have maturities of 2 to 10 years, making them a capital market instrument.",
-      "source_section": "S14",
-      "evidence_quote": "Treasury notes are US government debt instruments with maturities of 2 to 10 years.",
-      "evidence_verified": true
-    },
-    {
-      "id": 5,
       "question": "What is a feature of Treasury bills (T-bills)?",
       "options": {
-        "A": "Maturities of 20 or 30 years",
-        "B": "Semiannual coupon interest payments",
-        "C": "Very short maturities and default-risk free",
-        "D": "Issued by corporations"
+        "A": "Maturities of 2 to 10 years",
+        "B": "Default-risk free",
+        "C": "Maturities of 20 or 30 years",
+        "D": "Pay quarterly coupon interest payments"
       },
-      "answer": "C",
-      "explanation": "T-bills have very short maturities and are default-risk free, making them a low-risk investment.",
+      "answer": "B",
+      "explanation": "T-bills are default-risk free, meaning the probability of default by the issuer is very unlikely.",
       "source_section": "S6",
       "evidence_quote": "T-bills have very short maturities and a broad secondary market and are default-risk free.",
       "evidence_verified": true
     },
     {
-      "id": 6,
-      "question": "Which statement best describes commercial paper (CP)?",
+      "id": 4,
+      "question": "Which statement best describes capital market instruments?",
       "options": {
-        "A": "It is a long-term debt security",
-        "B": "It is issued by the government",
-        "C": "It has a maturity of one to 270 days",
-        "D": "It has a robust secondary market"
+        "A": "They have maturities of less than one year",
+        "B": "They have low default risk",
+        "C": "They have longer maturities and varying default risk",
+        "D": "They are highly homogeneous"
       },
       "answer": "C",
-      "explanation": "Commercial paper has a short maturity period, typically ranging from one to 270 days.",
-      "source_section": "S7",
-      "evidence_quote": "Commercial paper has a maturity of one to 270 days.",
+      "explanation": "Capital market instruments have longer maturities and varying default risk, from low to high.",
+      "source_section": "S12",
+      "evidence_quote": "The capital market is the market for longer-term financial instruments. The capital market is similar to the money market. However, maturities are longer, default risk varies to a greater degree from low to high, and liquidity is less certain, as is the homogeneity of the financial instruments.",
+      "evidence_verified": true
+    },
+    {
+      "id": 5,
+      "question": "What is a characteristic of Treasury notes (T-notes)?",
+      "options": {
+        "A": "Maturities of less than one year",
+        "B": "Pay annual coupon interest payments",
+        "C": "Maturities of 2 to 10 years",
+        "D": "No secondary market"
+      },
+      "answer": "C",
+      "explanation": "Treasury notes have maturities of 2 to 10 years, making them longer-term than T-bills.",
+      "source_section": "S14",
+      "evidence_quote": "Treasury notes are US government debt instruments with maturities of 2 to 10 years.",
+      "evidence_verified": true
+    },
+    {
+      "id": 6,
+      "question": "Which of the following is a capital market instrument?",
+      "options": {
+        "A": "Commercial paper",
+        "B": "Negotiable certificates of deposit (NCDs)",
+        "C": "Treasury bonds",
+        "D": "Federal funds"
+      },
+      "answer": "C",
+      "explanation": "Treasury bonds are longer-term debt instruments with maturities of 20 or 30 years, making them capital market instruments.",
+      "source_section": "S15",
+      "evidence_quote": "Longer-term Treasury issues, Treasury bonds, have maturities of 20 or 30 years.",
       "evidence_verified": true
     },
     {
       "id": 7,
-      "question": "What is a key difference between negotiable certificates of deposit (NCDs) and regular CDs?",
+      "question": "What is a feature of municipal bonds (munis)?",
       "options": {
-        "A": "NCDs have lower minimum amounts",
-        "B": "NCDs are insured by the government",
-        "C": "NCDs can be traded in a secondary market",
-        "D": "NCDs have shorter maturities"
+        "A": "Always exempt from federal taxes",
+        "B": "No default risk",
+        "C": "Maturities of less than one year",
+        "D": "Not rated for default risk"
       },
-      "answer": "C",
-      "explanation": "NCDs can be traded in a secondary market before maturity, unlike regular CDs which incur penalties for early withdrawal.",
-      "source_section": "S10",
-      "evidence_quote": "When the investor wishes to cash out early, there is a robust secondary market for trading the NCD.",
+      "answer": "A",
+      "explanation": "Municipal bonds have interest payments that are always exempt from federal taxes, making them attractive to high-income investors.",
+      "source_section": "S16",
+      "evidence_quote": "The defining feature of municipal bonds is that some interest payments are tax-free. Interest on munis is always exempt from federal taxes and sometimes exempt from state and local taxes.",
       "evidence_verified": true
     },
     {
       "id": 8,
-      "question": "Which instrument is an example of a capital market debt instrument?",
+      "question": "Which statement best describes stocks?",
       "options": {
-        "A": "Treasury bills",
-        "B": "Commercial paper",
-        "C": "Municipal bonds",
-        "D": "Negotiable certificates of deposit"
+        "A": "They have guaranteed cash flows",
+        "B": "They represent ownership in a corporation",
+        "C": "They have standardized contract terms",
+        "D": "They are less risky than bonds"
       },
-      "answer": "C",
-      "explanation": "Municipal bonds are long-term debt instruments issued by state and local governments, making them a capital market instrument.",
-      "source_section": "S16",
-      "evidence_quote": "State and local governments and taxing districts can issue debt in the form of municipal bonds (“munis”).",
+      "answer": "B",
+      "explanation": "Stocks represent ownership in a corporation, and their cash flows are more uncertain and risky than bonds.",
+      "source_section": "S18",
+      "evidence_quote": "For corporations, shares of stock represent ownership. Stocks are difficult to price compared to bonds.",
       "evidence_verified": true
     }
   ],
