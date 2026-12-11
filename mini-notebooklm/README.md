@@ -52,6 +52,7 @@ data/source  ->  load + clean  ->  inspect (words, tokens, sections)  ->  select
 | `prompt_builder.py` | System prompt (role, rules, audience, JSON schema), user prompt and repair prompt |
 | `llm_client.py` | Calls OpenAI, falls back to Cohere, retries once per provider |
 | `output_writer.py` | Parses and validates the JSON, checks evidence quotes, saves Markdown and JSON |
+| `quiz_player.py` | Optional: plays `output/quiz.json` in the terminal, checks answers, shows evidence and a score |
 
 ## Setup
 
@@ -90,6 +91,7 @@ python app.py --provider cohere                # use Cohere only
 python app.py --source data/other_file.pdf     # another source
 python app.py --dry-run                        # show the prompt without calling the LLM
 python app.py --context retrieval              # optional: keyword retrieval instead of direct injection
+python app.py --play                           # take the saved quiz yourself in the terminal, with a score
 ```
 
 ## Output file location

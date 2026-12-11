@@ -10,6 +10,7 @@ Run:
     python app.py --task "Write 5 questions about bonds only"
     python app.py --source data/my_file.pdf --provider cohere
     python app.py --dry-run             # build the prompt without calling the LLM
+    python app.py --play                # take the saved quiz in the terminal
 """
 
 from __future__ import annotations
@@ -28,6 +29,7 @@ from output_writer import (
     save_raw_failure,
     validate_quiz,
 )
+from quiz_player import play_quiz
 from prompt_builder import AUDIENCE, SYSTEM_PROMPT, build_repair_prompt, build_user_prompt
 from source_loader import SourceError, inspect_source, load_source, select_context
 
@@ -178,7 +180,9 @@ def main() -> None:
                         help="direct = send the whole source (default); retrieval = optional, for long sources")
     parser.add_argument("--max-words", type=int, default=3000, help="Word budget for --context retrieval")
     parser.add_argument("--dry-run", action="store_true", help="Build and print the prompt, no LLM call")
-    sys.exit(run(parser.parse_args()))
+    parser.add_argument("--play", action="store_true", help="Take the saved quiz in the terminal (no LLM call)")
+    args = parser.parse_args()
+    sys.exit(play_quiz() if args.play else run(args))
 
 
 if __name__ == "__main__":

@@ -41,7 +41,7 @@ RULES
 
 [USER]
 TASK
-default
+Create a multiple-choice quiz that checks whether a beginner understands the difference between money market and capital market instruments and the main features of each instrument.
 Target number of questions: 8.
 
 SOURCE CONTEXT (sections are labelled [S1], [S2], ...)
